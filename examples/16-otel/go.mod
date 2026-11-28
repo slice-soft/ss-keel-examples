@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/slice-soft/ss-keel-core v0.12.0
-	github.com/slice-soft/ss-keel-otel v1.1.2
+	github.com/slice-soft/ss-keel-otel v1.2.0
 )
 
 require (
