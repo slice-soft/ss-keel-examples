@@ -4,8 +4,12 @@ name: Sync Keel versions
 # copying from one was copying an old API. This checks weekly, bumps every
 # example to the latest release, and opens a PR only when they all still build.
 #
-# Requires EXAMPLES_SYNC_TOKEN: a PAT with Contents and Pull requests
-# (read/write) on this repository.
+# Uses the workflow's own GITHUB_TOKEN: the target is this same repository and
+# the repo lets Actions open PRs. It used to require a PAT secret that was never
+# created, so every weekly run failed with "Input required and not supplied:
+# token" until GitHub disabled the schedule. Trade-off: PRs opened with
+# GITHUB_TOKEN do not trigger other workflows, so CI runs once you push to the
+# branch or re-run it by hand.
 
 on:
   schedule:
@@ -15,9 +19,12 @@ on:
 
 jobs:
   sync:
+    permissions:
+      contents: write
+      pull-requests: write
     uses: slice-soft/ss-pipeline/.github/workflows/run-script-and-pr.yml@v0
     secrets:
-      token: ${{ secrets.EXAMPLES_SYNC_TOKEN }}
+      token: ${{ secrets.GITHUB_TOKEN }}
     with:
       script-path: scripts/sync-keel-versions.sh
       commit-message: "chore: bump examples to the latest Keel releases"
