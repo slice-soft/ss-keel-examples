@@ -44,8 +44,8 @@ github.com/slice-soft/ss-keel-core v0.12.0 h1:2IWst6cupbH8axcHZeY+xIKclwilZtTYcP
 github.com/slice-soft/ss-keel-core v0.12.0/go.mod h1:v9VPUAoEukLmvi5cnGZcqnJjKTG0I/mn4GDmT8wJ+UQ=
 github.com/slice-soft/ss-keel-jwt v1.8.2 h1:5EFTrRH22sgQQMs50uHKJMauU0dY2JSAsv/Yo5E88gc=
 github.com/slice-soft/ss-keel-jwt v1.8.2/go.mod h1:Pa4Fpk/0yxJB4nMZTyLS1sxEBl2x6ZvCRm9oQyZvraA=
-github.com/slice-soft/ss-keel-oauth v1.11.0 h1:Khg599x/SfROqpbYGNz4bNr41HPbMfXTEsXbWYnqLuM=
-github.com/slice-soft/ss-keel-oauth v1.11.0/go.mod h1:BV0B0iFINB+o759Vh783ejCU2Id/DlPT+QJkorcGiVw=
+github.com/slice-soft/ss-keel-oauth v1.11.1 h1:ggjfocC/KuktaOjrWqsN8HiEPUrEbAe3Uom8e+iiaFM=
+github.com/slice-soft/ss-keel-oauth v1.11.1/go.mod h1:BV0B0iFINB+o759Vh783ejCU2Id/DlPT+QJkorcGiVw=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.4.0/go.mod h1:YvHI0jy2hoMjB+UWwv71VJQ9isScKT/TqJzVSSt89Yw=
 github.com/stretchr/objx v0.5.0/go.mod h1:Yh+to48EsGEfYuaHDzXPcE3xhTkx73EhmCGUpEOglKo=
