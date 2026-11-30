@@ -11,7 +11,7 @@ Request body validation with struct tags. Keel returns structured 422 errors per
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

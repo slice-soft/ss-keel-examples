@@ -15,7 +15,7 @@ Login, token refresh, and route protection using [ss-keel-jwt](https://github.co
 
 ## Requirements
 
-- Go 1.25+
+- Go 1.26+
 
 ## How to Run
 

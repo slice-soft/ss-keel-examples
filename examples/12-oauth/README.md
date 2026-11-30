@@ -14,7 +14,7 @@ OAuth2 login with Google, GitHub, and GitLab using [ss-keel-oauth](https://githu
 
 ## Requirements
 
-- Go 1.25+
+- Go 1.26+
 - At least one OAuth app registered on a supported provider (see below)
 
 ## How to Run

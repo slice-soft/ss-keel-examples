@@ -13,7 +13,7 @@ JWT-based authentication with role-based access control.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

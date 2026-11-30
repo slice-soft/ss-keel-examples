@@ -11,7 +11,7 @@ Structured configuration loading from environment variables with typed defaults.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 
