@@ -12,7 +12,7 @@ Background job scheduling using Keel's `core.Scheduler` interface.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

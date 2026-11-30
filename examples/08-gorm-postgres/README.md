@@ -12,7 +12,7 @@ Database-backed CRUD using [ss-keel-gorm](https://github.com/slice-soft/ss-keel-
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 - Docker (for PostgreSQL)
 
 ## How to Run

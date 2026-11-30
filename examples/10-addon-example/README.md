@@ -28,7 +28,7 @@ In this example, the `ratelimit` addon lives in `internal/addon/ratelimit/` to k
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

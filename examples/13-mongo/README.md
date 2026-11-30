@@ -16,7 +16,7 @@ Notes CRUD API using [ss-keel-mongo](https://github.com/slice-soft/ss-keel-mongo
 
 ## Requirements
 
-- Go 1.25+
+- Go 1.26+
 - MongoDB 6+ (local or Docker)
 
 ## How to Run

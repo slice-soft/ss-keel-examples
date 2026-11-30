@@ -15,7 +15,7 @@ Cache-aside notes API using [ss-keel-redis](https://github.com/slice-soft/ss-kee
 
 ## Requirements
 
-- Go 1.25+
+- Go 1.26+
 - Redis 7+ (local or Docker)
 
 ## How to Run

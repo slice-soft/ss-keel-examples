@@ -12,7 +12,7 @@ The minimal Keel application. One file, one route, zero boilerplate.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

@@ -13,7 +13,7 @@ Custom HTTP middleware: correlation ID, response timer, and IP blocklist.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 

@@ -14,7 +14,7 @@ Full CRUD API for a `Task` resource using in-memory storage and route groups.
 
 ## Requirements
 
-- Go 1.21+
+- Go 1.26+
 
 ## How to Run
 
