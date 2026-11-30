@@ -1,6 +1,6 @@
 module health-check
 
-go 1.25
+go 1.26.0
 
 require github.com/slice-soft/ss-keel-core v0.12.0
 
