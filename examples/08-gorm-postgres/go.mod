@@ -3,8 +3,8 @@ module gorm-postgres
 go 1.26.0
 
 require (
-	github.com/slice-soft/ss-keel-core v0.16.0
-	github.com/slice-soft/ss-keel-gorm v1.10.0
+	github.com/slice-soft/ss-keel-core v0.17.0
+	github.com/slice-soft/ss-keel-gorm v1.10.1
 	gorm.io/gorm v1.31.1
 )
 
