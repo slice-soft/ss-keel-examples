@@ -40,10 +40,10 @@ github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZb
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/rivo/uniseg v0.2.0 h1:S1pD9weZBuJdFmowNwbpi7BJ8TNftyUImj/0WQi72jY=
 github.com/rivo/uniseg v0.2.0/go.mod h1:J6wj4VEh+S6ZtnVlnTBMWIodfgj8LQOQFoIToxlJtxc=
-github.com/slice-soft/ss-keel-core v0.16.0 h1:fxHnHAfbQFW5UgE/7Zx6qvyo8vcILfWGK6Zje44Qxhg=
-github.com/slice-soft/ss-keel-core v0.16.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
-github.com/slice-soft/ss-keel-devpanel v1.14.1 h1:SwnraBnU5oHunpMysUlqkOUNKlt57cBZGYI7kH6KTnc=
-github.com/slice-soft/ss-keel-devpanel v1.14.1/go.mod h1:lFP3Zf6RNVyDWe0xe6BaMXTTxRREC0G7LBxWteQILhA=
+github.com/slice-soft/ss-keel-core v0.17.0 h1:nUNvH8x40Xzk4zQGksYGH+l/JD/b4Fk8y7b87k/xtNY=
+github.com/slice-soft/ss-keel-core v0.17.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
+github.com/slice-soft/ss-keel-devpanel v1.14.2 h1:/ZQYo5j8GwPWrKTwsdkfHPi2cxi4JmEntcUPYNCQn4s=
+github.com/slice-soft/ss-keel-devpanel v1.14.2/go.mod h1:10j62ah/dcDRgn0j45dDYBIPT/6tBPOOraup33ak//s=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.4.0/go.mod h1:YvHI0jy2hoMjB+UWwv71VJQ9isScKT/TqJzVSSt89Yw=
 github.com/stretchr/objx v0.5.0/go.mod h1:Yh+to48EsGEfYuaHDzXPcE3xhTkx73EhmCGUpEOglKo=

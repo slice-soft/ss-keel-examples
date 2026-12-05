@@ -135,10 +135,10 @@ github.com/rogpeppe/go-internal v1.9.0/go.mod h1:WtVeX8xhTBvf0smdhujwtBcq4Qrzq/f
 github.com/rogpeppe/go-internal v1.12.0/go.mod h1:E+RYuTGaKKdloAfM02xzb0FW3Paa99yedzYV+kq4uf4=
 github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
 github.com/shopspring/decimal v1.4.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
-github.com/slice-soft/ss-keel-core v0.16.0 h1:fxHnHAfbQFW5UgE/7Zx6qvyo8vcILfWGK6Zje44Qxhg=
-github.com/slice-soft/ss-keel-core v0.16.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
-github.com/slice-soft/ss-keel-gorm v1.10.0 h1:1UhXW/t5aEt8T3Ae7+Nq3cI+MgLAVFFmBb79EV04ayM=
-github.com/slice-soft/ss-keel-gorm v1.10.0/go.mod h1:a13Src/IKVHRz7VXZCxWPd0Fig0nLqnj2EGkHX8urTw=
+github.com/slice-soft/ss-keel-core v0.17.0 h1:nUNvH8x40Xzk4zQGksYGH+l/JD/b4Fk8y7b87k/xtNY=
+github.com/slice-soft/ss-keel-core v0.17.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
+github.com/slice-soft/ss-keel-gorm v1.10.1 h1:ojLYjfiVyGBoigBxAXorLVkVcn6j/c8JPAA2O2Pvv7k=
+github.com/slice-soft/ss-keel-gorm v1.10.1/go.mod h1:jpAsGNG9j9z9H3xysvIskXXrCSGopCzUpletqmFdr4U=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.4.0/go.mod h1:YvHI0jy2hoMjB+UWwv71VJQ9isScKT/TqJzVSSt89Yw=
 github.com/stretchr/objx v0.5.0/go.mod h1:Yh+to48EsGEfYuaHDzXPcE3xhTkx73EhmCGUpEOglKo=

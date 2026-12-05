@@ -51,10 +51,10 @@ github.com/redis/go-redis/v9 v9.7.3 h1:YpPyAayJV+XErNsatSElgRZZVCwXX9QzkKYNvO7x0
 github.com/redis/go-redis/v9 v9.7.3/go.mod h1:bGUrSggJ9X9GUmZpZNEOQKaANxSGgOEBRltRTZHSvrA=
 github.com/rivo/uniseg v0.2.0 h1:S1pD9weZBuJdFmowNwbpi7BJ8TNftyUImj/0WQi72jY=
 github.com/rivo/uniseg v0.2.0/go.mod h1:J6wj4VEh+S6ZtnVlnTBMWIodfgj8LQOQFoIToxlJtxc=
-github.com/slice-soft/ss-keel-core v0.16.0 h1:fxHnHAfbQFW5UgE/7Zx6qvyo8vcILfWGK6Zje44Qxhg=
-github.com/slice-soft/ss-keel-core v0.16.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
-github.com/slice-soft/ss-keel-redis v1.6.0 h1:+tzCliioS+0xEp0B9zCKVh7MmurMLLaRhMZ8o4Y5Z60=
-github.com/slice-soft/ss-keel-redis v1.6.0/go.mod h1:efNeBM5y3i7RcBlQxPC4AUXyAiGKZr/BJ/uet4BrLEs=
+github.com/slice-soft/ss-keel-core v0.17.0 h1:nUNvH8x40Xzk4zQGksYGH+l/JD/b4Fk8y7b87k/xtNY=
+github.com/slice-soft/ss-keel-core v0.17.0/go.mod h1:LpQtpOW+hXxxcf7eqeKK1R9yHcX9pQ7jFIhoZ3LF6LA=
+github.com/slice-soft/ss-keel-redis v1.6.1 h1:9XZlNYXjF+H8Ed/1OCyVdjBleTybY6GihaweudwCZB0=
+github.com/slice-soft/ss-keel-redis v1.6.1/go.mod h1:SF1dzc1Ftexl9fLz+DwBJs7zcw2uZS2124Tdz2Yg1m4=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.4.0/go.mod h1:YvHI0jy2hoMjB+UWwv71VJQ9isScKT/TqJzVSSt89Yw=
 github.com/stretchr/objx v0.5.0/go.mod h1:Yh+to48EsGEfYuaHDzXPcE3xhTkx73EhmCGUpEOglKo=

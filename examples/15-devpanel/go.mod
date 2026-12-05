@@ -3,8 +3,8 @@ module devpanel-example
 go 1.26.0
 
 require (
-	github.com/slice-soft/ss-keel-core v0.16.0
-	github.com/slice-soft/ss-keel-devpanel v1.14.1
+	github.com/slice-soft/ss-keel-core v0.17.0
+	github.com/slice-soft/ss-keel-devpanel v1.14.2
 )
 
 require (
