@@ -164,6 +164,12 @@ ss-keel-examples/
 
 Examples that fix bugs, improve clarity, or add new concepts are welcome. Please open an issue first to discuss the change.
 
+## Community
+
+- 💬 **Questions and chat:** [SliceSoft Discord](https://discord.gg/JTTXyX5cEQ), channel `#help`
+- 🐛 **Bugs, ideas and proposals:** [open an issue](https://github.com/slice-soft/ss-keel-examples/issues/new/choose)
+- 📜 **Governance:** the rules for every SliceSoft project live in [ss-community](https://github.com/slice-soft/ss-community)
+
 ## License
 
 [MIT](./LICENSE) — SliceSoft
