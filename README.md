@@ -1,6 +1,6 @@
 # Keel Examples
 
-A curated collection of example projects demonstrating how to build production-style services with the [Keel](https://keel-go.dev) framework and the [Keel CLI](https://github.com/slice-soft/ss-keel-cli).
+A curated collection of example projects demonstrating how to build production-style services with the [Keel](https://keel-go.dev) framework and the [Keel CLI](https://github.com/slice-soft/keel).
 
 Each example is small, focused, and self-contained — you can run any of them independently in under a minute.
 
@@ -154,7 +154,7 @@ ss-keel-examples/
 | Project | Description |
 |---------|-------------|
 | [ss-keel-core](https://github.com/slice-soft/ss-keel-core) | The Keel framework |
-| [ss-keel-cli](https://github.com/slice-soft/ss-keel-cli) | CLI for scaffolding Keel projects |
+| [keel](https://github.com/slice-soft/keel) | CLI for scaffolding Keel projects |
 | [ss-keel-docs](https://github.com/slice-soft/ss-keel-docs) | Official documentation |
 | [ss-keel-addon-template](https://github.com/slice-soft/ss-keel-addon-template) | Template for creating Keel addons |
 
